@@ -13,7 +13,6 @@ I'm currently learning and improving my frontend development skills by building 
 
 - HTML5
 - CSS3
-- SCSS
 - Flexbox
 - CSS Grid
 - BOOTSTRAP
@@ -29,14 +28,14 @@ I'm currently learning and improving my frontend development skills by building 
 
 **AURORA — Aesthetic Clinic**
 
-A modern and elegant beauty clinic website designed using HTML, CSS and SCSS.
+A modern and elegant beauty clinic website designed using HTML, CSS .
 
 🔗 [View Project](https://mahsa-7-norouzi.github.io/AURORA-AESTHETIC-CLINIC/)
 
 
 💳 ZARINPAL — Payment Gateway Landing Page
 
-A modern and elegant landing page for ZarinPal, Iran's leading online payment gateway, designed using HTML, CSS and SCSS.
+A modern and elegant landing page for ZarinPal, Iran's leading online payment gateway, A responsive front-end website inspired by Zarinpal, built with HTML, CSS and Bootstrap .
 
 🔗 [View Project](https://mahsa-7-norouzi.github.io/zarinpal/)
 
