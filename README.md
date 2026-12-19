@@ -33,6 +33,14 @@ A modern and elegant beauty clinic website designed using HTML, CSS and SCSS.
 
 🔗 [View Project](https://mahsa-7-norouzi.github.io/AURORA-AESTHETIC-CLINIC/)
 
+
+💳 ZARINPAL — Payment Gateway Landing Page
+
+A modern and elegant landing page for ZarinPal, Iran's leading online payment gateway, designed using HTML, CSS and SCSS.
+
+🔗 [View Project](https://mahsa-7-norouzi.github.io/zarinpal/)
+
+
 ### 🎯 My Goals
 
 - Improve my frontend development skills
