@@ -16,7 +16,8 @@ I'm currently learning and improving my frontend development skills by building 
 - SCSS
 - Flexbox
 - CSS Grid
-- Responsive Web Design (Learning)
+- BOOTSTRAP
+- Responsive Web Design 
 
 ### 🌱 Currently Learning
 
